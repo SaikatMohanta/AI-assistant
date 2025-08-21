@@ -1,0 +1,20 @@
+{
+    "esp32_cam": {
+        "ip": "192.168.1.100",
+        "port": 80,
+        "stream_url": "/stream",
+        "capture_url": "/capture"
+    },
+    "webcam": {
+        "index": 0,
+        "width": 640,
+        "height": 480,
+        "fps": 30
+    },
+    "face_recognition": {
+        "confidence_threshold": 0.6,
+        "known_faces_dir": "memory/vision/faces",
+        "min_face_size": 20,
+        "face_match_tolerance": 0.6
+    }
+}

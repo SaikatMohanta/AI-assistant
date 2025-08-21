@@ -1,0 +1,20 @@
+@echo off
+mkdir "src\core" 2>nul
+mkdir "src\modules" 2>nul
+mkdir "src\utils" 2>nul
+mkdir "documents" 2>nul
+mkdir "media\audio" 2>nul
+mkdir "media\video" 2>nul
+mkdir "memory\users" 2>nul
+mkdir "memory\personality" 2>nul
+mkdir "memory\backups" 2>nul
+mkdir "memory\vision" 2>nul
+mkdir "memory\vision\faces" 2>nul
+mkdir "config" 2>nul
+mkdir "esp32_cam" 2>nul
+mkdir "logs" 2>nul
+echo. > "src\__init__.py"
+echo. > "src\core\__init__.py"
+echo. > "src\modules\__init__.py"
+echo. > "src\utils\__init__.py"
+echo Setup completed!

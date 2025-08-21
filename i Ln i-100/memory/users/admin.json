@@ -1,0 +1,80 @@
+{
+  "mental_model": {
+    "beliefs": {},
+    "knowledge": {
+      "general": 0.2550000000000001
+    },
+    "intentions": {
+      "information_request": 0.061767339628394716,
+      "document": 0.22961521315905306,
+      "action_request": 1.0
+    },
+    "personality_traits": {},
+    "interaction_history": [
+      {
+        "timestamp": "2025-04-07T08:51:12.722633",
+        "query": "search what is artificial intelligence"
+      },
+      {
+        "timestamp": "2025-04-07T08:51:36.937811",
+        "query": "read README.md"
+      },
+      {
+        "timestamp": "2025-04-07T09:21:17.906437",
+        "query": "read README.md"
+      },
+      {
+        "timestamp": "2025-04-07T09:24:13.052054",
+        "query": "analyze README.md"
+      },
+      {
+        "timestamp": "2025-04-07T09:26:42.152423",
+        "query": "play music Shri-Hari-Stotram"
+      },
+      {
+        "timestamp": "2025-04-07T09:27:09.467506",
+        "query": "play music Shri-Hari-Stotram.mp3"
+      },
+      {
+        "timestamp": "2025-04-07T09:39:31.260389",
+        "query": "play music SHS.mp3"
+      },
+      {
+        "timestamp": "2025-04-07T09:42:09.238127",
+        "query": "play music SHS.mp3"
+      },
+      {
+        "timestamp": "2025-04-07T09:42:33.979227",
+        "query": "play music SHS.mp3"
+      },
+      {
+        "timestamp": "2025-04-07T10:00:09.967755",
+        "query": "play music SHS.mp3"
+      },
+      {
+        "timestamp": "2025-04-07T10:02:16.812236",
+        "query": "play music SHS.mp3"
+      },
+      {
+        "timestamp": "2025-04-07T10:03:10.987442",
+        "query": "play music SHS.mp3"
+      },
+      {
+        "timestamp": "2025-04-07T10:03:42.027680",
+        "query": "play music SHS.mp3"
+      },
+      {
+        "timestamp": "2025-04-07T10:05:31.837980",
+        "query": "play music SHS.mp3"
+      },
+      {
+        "timestamp": "2025-04-07T10:06:37.291054",
+        "query": "play music SHS.mp3"
+      },
+      {
+        "timestamp": "2025-04-07T10:11:18.513624",
+        "query": "play music SHS.mp3"
+      }
+    ]
+  }
+}

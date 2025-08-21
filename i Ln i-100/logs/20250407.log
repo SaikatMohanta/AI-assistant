@@ -1,0 +1,5 @@
+2025-04-07 06:11:06,591 - AI_Assistant - ERROR - Error processing command: 'TheoryOfMind' object has no attribute '_classify_intent'
+2025-04-07 06:11:50,401 - AI_Assistant - ERROR - Error processing command: 'TheoryOfMind' object has no attribute '_classify_intent'
+2025-04-07 06:13:05,622 - AI_Assistant - ERROR - Error processing command: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte
+2025-04-07 06:13:13,466 - AI_Assistant - ERROR - Error processing command: Access to this directory is restricted
+2025-04-07 06:13:43,292 - AI_Assistant - ERROR - Error processing command: 'TheoryOfMind' object has no attribute 'predict_user_needs'

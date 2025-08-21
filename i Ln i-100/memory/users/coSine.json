@@ -1,0 +1,113 @@
+{
+  "mental_model": {
+    "beliefs": {},
+    "knowledge": {
+      "general": 0.5500000000000002
+    },
+    "intentions": {
+      "information_request": 1.0,
+      "document": 0.06929869311662455,
+      "action_request": 0.14732128174768427,
+      "general_query": 0.23936393807329975
+    },
+    "personality_traits": {},
+    "interaction_history": [
+      {
+        "timestamp": "2025-04-07T06:12:45.577154",
+        "query": "search what is artificial intelligence"
+      },
+      {
+        "timestamp": "2025-04-07T06:12:55.963393",
+        "query": "search what is artificial intelligence"
+      },
+      {
+        "timestamp": "2025-04-07T06:13:05.620058",
+        "query": "Enter command: analyze test.txt"
+      },
+      {
+        "timestamp": "2025-04-07T06:13:13.464235",
+        "query": "Enter command: read test.txt"
+      },
+      {
+        "timestamp": "2025-04-07T06:13:19.769521",
+        "query": "Enter command: play music test.mp3"
+      },
+      {
+        "timestamp": "2025-04-07T06:13:29.268972",
+        "query": "Enter command: extract audio test.mp4"
+      },
+      {
+        "timestamp": "2025-04-07T06:13:43.291867",
+        "query": "Enter command: voice"
+      },
+      {
+        "timestamp": "2025-04-07T06:15:32.137139",
+        "query": "search what is artificial intelligence"
+      },
+      {
+        "timestamp": "2025-04-07T06:15:52.495078",
+        "query": "play music test.mp3"
+      },
+      {
+        "timestamp": "2025-04-07T06:16:59.528593",
+        "query": "search what is artificial intelligence"
+      },
+      {
+        "timestamp": "2025-04-07T06:18:09.370895",
+        "query": "search what is artificial intelligence"
+      },
+      {
+        "timestamp": "2025-04-07T06:18:59.379562",
+        "query": "quit"
+      },
+      {
+        "timestamp": "2025-04-07T06:19:28.444836",
+        "query": "search what is artificial intelligence"
+      },
+      {
+        "timestamp": "2025-04-07T06:20:26.200655",
+        "query": "quit"
+      },
+      {
+        "timestamp": "2025-04-07T06:21:47.750524",
+        "query": "search what is artificial intelligence"
+      },
+      {
+        "timestamp": "2025-04-07T07:01:55.274968",
+        "query": "search what is artificial intelligence"
+      },
+      {
+        "timestamp": "2025-04-07T07:02:19.939846",
+        "query": "search( what is artificial intelligence)"
+      },
+      {
+        "timestamp": "2025-04-07T07:03:39.311840",
+        "query": "search what is artificial intelligence"
+      },
+      {
+        "timestamp": "2025-04-07T07:05:27.069793",
+        "query": "search what is artificial intelligence"
+      },
+      {
+        "timestamp": "2025-04-07T07:06:06.013603",
+        "query": "search what is artificial intelligence"
+      },
+      {
+        "timestamp": "2025-04-07T07:06:54.432033",
+        "query": "search what is artificial intelligence"
+      },
+      {
+        "timestamp": "2025-04-07T07:08:14.069885",
+        "query": "search what is artificial intelligence"
+      },
+      {
+        "timestamp": "2025-04-07T07:11:20.769000",
+        "query": "search what is artificial intelligence"
+      },
+      {
+        "timestamp": "2025-04-07T07:12:01.808157",
+        "query": "search what is artificial intelligence"
+      }
+    ]
+  }
+}

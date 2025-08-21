@@ -1,0 +1,15 @@
+setup.py
+ai_assistant.egg-info/PKG-INFO
+ai_assistant.egg-info/SOURCES.txt
+ai_assistant.egg-info/dependency_links.txt
+ai_assistant.egg-info/top_level.txt
+src/__init__.py
+src/main.py
+src/core/__init__.py
+src/core/assistant.py
+src/modules/__init__.py
+src/modules/document_analyzer.py
+src/modules/pattern_learner.py
+src/modules/web_search.py
+src/utils/__init__.py
+src/utils/logger.py
